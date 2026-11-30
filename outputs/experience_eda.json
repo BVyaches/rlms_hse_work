@@ -1,0 +1,682 @@
+{
+  "funnel": {
+    "records_in_2016": 18756,
+    "adult_age_20_60": 10531,
+    "cohort_with_personality": 10517,
+    "cohort_fractional_age": 5257
+  },
+  "class_counts": {
+    "main": {
+      "1": 3926,
+      "0": 3881,
+      "unknown": 2710,
+      "cohort": 10517,
+      "binary": 7807,
+      "positive_pct_binary": 50.29
+    },
+    "strict": {
+      "1": 869,
+      "0": 3881,
+      "unknown": 2710,
+      "cohort": 7460,
+      "binary": 4750,
+      "positive_pct_binary": 18.29
+    }
+  },
+  "label_quality": {
+    "confirmed": 4490,
+    "single_report": 260,
+    "contradictory": 3057,
+    "insufficient": 2710
+  },
+  "contradictory_pct_cohort": 29.07,
+  "positive_sources": {
+    "attempt_only": 2798,
+    "employment_only": 131,
+    "both": 997
+  },
+  "employment_positive_person_years": {
+    "main_owner_activity": 2106,
+    "main_own_enterprise": 148,
+    "main_own_account": 1310,
+    "main_registered": 392,
+    "second_owner_activity": 14,
+    "second_own_enterprise": 7,
+    "second_own_account": 29,
+    "second_registered": 32
+  },
+  "by_adult_interviews": {
+    "1-5": {
+      "positive_noncontradictory": 119,
+      "contradictory": 79,
+      "negative": 8,
+      "unknown": 654,
+      "n": 860,
+      "detected_pct": 23.02,
+      "strict_detected_pct": 15.24,
+      "unknown_pct": 76.05
+    },
+    "6-10": {
+      "positive_noncontradictory": 163,
+      "contradictory": 366,
+      "negative": 271,
+      "unknown": 1018,
+      "n": 1818,
+      "detected_pct": 29.1,
+      "strict_detected_pct": 11.23,
+      "unknown_pct": 56.0
+    },
+    "11-15": {
+      "positive_noncontradictory": 265,
+      "contradictory": 897,
+      "negative": 1587,
+      "unknown": 549,
+      "n": 3298,
+      "detected_pct": 35.23,
+      "strict_detected_pct": 11.04,
+      "unknown_pct": 16.65
+    },
+    "16-20": {
+      "positive_noncontradictory": 146,
+      "contradictory": 724,
+      "negative": 1017,
+      "unknown": 281,
+      "n": 2168,
+      "detected_pct": 40.13,
+      "strict_detected_pct": 10.11,
+      "unknown_pct": 12.96
+    },
+    "21-30": {
+      "positive_noncontradictory": 176,
+      "contradictory": 991,
+      "negative": 998,
+      "unknown": 208,
+      "n": 2373,
+      "detected_pct": 49.18,
+      "strict_detected_pct": 12.74,
+      "unknown_pct": 8.77
+    }
+  },
+  "history_medians_by_class": {
+    "n_observed_years": {
+      "1": 16.0,
+      "0": 16.0,
+      "unknown": 9.0
+    },
+    "n_adult_interviews": {
+      "1": 16.0,
+      "0": 16.0,
+      "unknown": 9.0
+    },
+    "n_valid_attempt_responses": {
+      "1": 15.0,
+      "0": 16.0,
+      "unknown": 8.0
+    }
+  },
+  "first_positive_period": {
+    "1994–98": 283,
+    "2000–09": 1123,
+    "2010–15": 1394,
+    "2016": 314,
+    "2017–21": 547,
+    "2022–25": 265
+  },
+  "last_adult_period_by_class": {
+    "2016": {
+      "1": 193,
+      "0": 0,
+      "unknown": 541
+    },
+    "2017–20": {
+      "1": 650,
+      "0": 0,
+      "unknown": 1590
+    },
+    "2021–22": {
+      "1": 431,
+      "0": 0,
+      "unknown": 567
+    },
+    "2023–25": {
+      "1": 2652,
+      "0": 3881,
+      "unknown": 12
+    }
+  },
+  "first_positive_before_2016": 2800,
+  "annual_coverage": {
+    "1994.0": {
+      "adult_interviews": 1079,
+      "valid_j60": 0,
+      "employment_evidence": 60
+    },
+    "1995.0": {
+      "adult_interviews": 1136,
+      "valid_j60": 0,
+      "employment_evidence": 51
+    },
+    "1996.0": {
+      "adult_interviews": 1298,
+      "valid_j60": 0,
+      "employment_evidence": 30
+    },
+    "1998.0": {
+      "adult_interviews": 1632,
+      "valid_j60": 1611,
+      "employment_evidence": 28
+    },
+    "2000.0": {
+      "adult_interviews": 1945,
+      "valid_j60": 1932,
+      "employment_evidence": 23
+    },
+    "2001.0": {
+      "adult_interviews": 2228,
+      "valid_j60": 2206,
+      "employment_evidence": 24
+    },
+    "2002.0": {
+      "adult_interviews": 2451,
+      "valid_j60": 2418,
+      "employment_evidence": 25
+    },
+    "2003.0": {
+      "adult_interviews": 2686,
+      "valid_j60": 2663,
+      "employment_evidence": 34
+    },
+    "2004.0": {
+      "adult_interviews": 2892,
+      "valid_j60": 2843,
+      "employment_evidence": 38
+    },
+    "2005.0": {
+      "adult_interviews": 3027,
+      "valid_j60": 2930,
+      "employment_evidence": 114
+    },
+    "2006.0": {
+      "adult_interviews": 3828,
+      "valid_j60": 3781,
+      "employment_evidence": 121
+    },
+    "2007.0": {
+      "adult_interviews": 4070,
+      "valid_j60": 4043,
+      "employment_evidence": 142
+    },
+    "2008.0": {
+      "adult_interviews": 4271,
+      "valid_j60": 4230,
+      "employment_evidence": 139
+    },
+    "2009.0": {
+      "adult_interviews": 4543,
+      "valid_j60": 4513,
+      "employment_evidence": 146
+    },
+    "2010.0": {
+      "adult_interviews": 6230,
+      "valid_j60": 5903,
+      "employment_evidence": 205
+    },
+    "2011.0": {
+      "adult_interviews": 7029,
+      "valid_j60": 6696,
+      "employment_evidence": 228
+    },
+    "2012.0": {
+      "adult_interviews": 7734,
+      "valid_j60": 7458,
+      "employment_evidence": 272
+    },
+    "2013.0": {
+      "adult_interviews": 8298,
+      "valid_j60": 8126,
+      "employment_evidence": 293
+    },
+    "2014.0": {
+      "adult_interviews": 8366,
+      "valid_j60": 8232,
+      "employment_evidence": 305
+    },
+    "2015.0": {
+      "adult_interviews": 9236,
+      "valid_j60": 9121,
+      "employment_evidence": 128
+    },
+    "2016.0": {
+      "adult_interviews": 10517,
+      "valid_j60": 10400,
+      "employment_evidence": 155
+    },
+    "2017.0": {
+      "adult_interviews": 9528,
+      "valid_j60": 9463,
+      "employment_evidence": 158
+    },
+    "2018.0": {
+      "adult_interviews": 8648,
+      "valid_j60": 8561,
+      "employment_evidence": 129
+    },
+    "2019.0": {
+      "adult_interviews": 8160,
+      "valid_j60": 8122,
+      "employment_evidence": 136
+    },
+    "2020.0": {
+      "adult_interviews": 7569,
+      "valid_j60": 7553,
+      "employment_evidence": 117
+    },
+    "2021.0": {
+      "adult_interviews": 7290,
+      "valid_j60": 7247,
+      "employment_evidence": 115
+    },
+    "2022.0": {
+      "adult_interviews": 6640,
+      "valid_j60": 6598,
+      "employment_evidence": 108
+    },
+    "2023.0": {
+      "adult_interviews": 6361,
+      "valid_j60": 6327,
+      "employment_evidence": 108
+    },
+    "2024.0": {
+      "adult_interviews": 5974,
+      "valid_j60": 5950,
+      "employment_evidence": 268
+    },
+    "2025.0": {
+      "adult_interviews": 5651,
+      "valid_j60": 5634,
+      "employment_evidence": 285
+    }
+  },
+  "j60_responses_adult_interviews": {
+    "never": 135234,
+    "tried": 19327,
+    "dont_know": 884,
+    "refusal": 121,
+    "no_answer": 500,
+    "system_missing": 4251
+  },
+  "feature_missing": {
+    "age": {
+      "valid": 10517.0,
+      "missing": 0.0,
+      "pct_missing": 0.0
+    },
+    "h5": {
+      "valid": 10517.0,
+      "missing": 0.0,
+      "pct_missing": 0.0
+    },
+    "diplom": {
+      "valid": 10504.0,
+      "missing": 13.0,
+      "pct_missing": 0.12
+    },
+    "j446": {
+      "valid": 9965.0,
+      "missing": 552.0,
+      "pct_missing": 5.25
+    },
+    "j445_1": {
+      "valid": 10512.0,
+      "missing": 5.0,
+      "pct_missing": 0.05
+    },
+    "j445_2": {
+      "valid": 10504.0,
+      "missing": 13.0,
+      "pct_missing": 0.12
+    },
+    "j445_3": {
+      "valid": 10467.0,
+      "missing": 50.0,
+      "pct_missing": 0.48
+    },
+    "j445_4": {
+      "valid": 10488.0,
+      "missing": 29.0,
+      "pct_missing": 0.28
+    },
+    "j445_5": {
+      "valid": 10482.0,
+      "missing": 35.0,
+      "pct_missing": 0.33
+    },
+    "j445_6": {
+      "valid": 10472.0,
+      "missing": 45.0,
+      "pct_missing": 0.43
+    },
+    "j445_7": {
+      "valid": 10436.0,
+      "missing": 81.0,
+      "pct_missing": 0.77
+    },
+    "j445_8": {
+      "valid": 10477.0,
+      "missing": 40.0,
+      "pct_missing": 0.38
+    },
+    "j445_9": {
+      "valid": 10468.0,
+      "missing": 49.0,
+      "pct_missing": 0.47
+    },
+    "j445_10": {
+      "valid": 10443.0,
+      "missing": 74.0,
+      "pct_missing": 0.7
+    },
+    "j445_11": {
+      "valid": 10473.0,
+      "missing": 44.0,
+      "pct_missing": 0.42
+    },
+    "j445_12": {
+      "valid": 10473.0,
+      "missing": 44.0,
+      "pct_missing": 0.42
+    },
+    "j445_13": {
+      "valid": 10470.0,
+      "missing": 47.0,
+      "pct_missing": 0.45
+    },
+    "j445_14": {
+      "valid": 10505.0,
+      "missing": 12.0,
+      "pct_missing": 0.11
+    },
+    "j445_15": {
+      "valid": 10495.0,
+      "missing": 22.0,
+      "pct_missing": 0.21
+    },
+    "j445_16": {
+      "valid": 10483.0,
+      "missing": 34.0,
+      "pct_missing": 0.32
+    },
+    "j445_17": {
+      "valid": 10460.0,
+      "missing": 57.0,
+      "pct_missing": 0.54
+    },
+    "j445_18": {
+      "valid": 10475.0,
+      "missing": 42.0,
+      "pct_missing": 0.4
+    },
+    "j445_19": {
+      "valid": 10481.0,
+      "missing": 36.0,
+      "pct_missing": 0.34
+    },
+    "j445_20": {
+      "valid": 10495.0,
+      "missing": 22.0,
+      "pct_missing": 0.21
+    },
+    "j445_21": {
+      "valid": 10480.0,
+      "missing": 37.0,
+      "pct_missing": 0.35
+    },
+    "j445_22": {
+      "valid": 10400.0,
+      "missing": 117.0,
+      "pct_missing": 1.11
+    },
+    "j445_23": {
+      "valid": 10512.0,
+      "missing": 5.0,
+      "pct_missing": 0.05
+    },
+    "j445_24": {
+      "valid": 10506.0,
+      "missing": 11.0,
+      "pct_missing": 0.1
+    }
+  },
+  "all_personality_items_valid": 9832,
+  "numeric_iqr": {
+    "age": {
+      "q1": 30.5,
+      "q3": 49.5,
+      "iqr_flags": 0
+    },
+    "j446": {
+      "q1": 2.0,
+      "q3": 5.0,
+      "iqr_flags": 340
+    }
+  },
+  "feature_distributions": {
+    "Age": {
+      "20–29": {
+        "1": 698,
+        "0": 788,
+        "unknown": 878
+      },
+      "30–39": {
+        "1": 1186,
+        "0": 1109,
+        "unknown": 786
+      },
+      "40–49": {
+        "1": 1056,
+        "0": 889,
+        "unknown": 510
+      },
+      "50–60": {
+        "1": 986,
+        "0": 1095,
+        "unknown": 536
+      }
+    },
+    "Sex": {
+      "Men": {
+        "1": 2055,
+        "0": 1440,
+        "unknown": 1257
+      },
+      "Women": {
+        "1": 1871,
+        "0": 2441,
+        "unknown": 1453
+      },
+      "Missing": {
+        "1": 0,
+        "0": 0,
+        "unknown": 0
+      }
+    },
+    "Education": {
+      "Higher": {
+        "1": 1243,
+        "0": 1194,
+        "unknown": 806
+      },
+      "Other or unreported": {
+        "1": 2683,
+        "0": 2687,
+        "unknown": 1904
+      }
+    },
+    "General risk": {
+      "0–3": {
+        "1": 1583,
+        "0": 1918,
+        "unknown": 1081
+      },
+      "4–6": {
+        "1": 1406,
+        "0": 1301,
+        "unknown": 1049
+      },
+      "7–10": {
+        "1": 752,
+        "0": 463,
+        "unknown": 412
+      },
+      "Missing": {
+        "1": 185,
+        "0": 199,
+        "unknown": 168
+      }
+    }
+  },
+  "education_detail": {
+    "Secondary or less": {
+      "1": null,
+      "0": null,
+      "unknown": 1198
+    },
+    "Vocational": {
+      "1": null,
+      "0": null,
+      "unknown": 697
+    },
+    "Higher": {
+      "1": null,
+      "0": null,
+      "unknown": 806
+    },
+    "Missing": {
+      "1": null,
+      "0": null,
+      "unknown": 9
+    }
+  },
+  "personality_item_means": {
+    "j445_1": {
+      "1": 2.11,
+      "0": 2.15,
+      "unknown": 2.18
+    },
+    "j445_2": {
+      "1": 1.78,
+      "0": 1.73,
+      "unknown": 1.77
+    },
+    "j445_3": {
+      "1": 2.56,
+      "0": 2.8,
+      "unknown": 2.76
+    },
+    "j445_4": {
+      "1": 2.42,
+      "0": 2.39,
+      "unknown": 2.38
+    },
+    "j445_5": {
+      "1": 2.46,
+      "0": 2.52,
+      "unknown": 2.49
+    },
+    "j445_6": {
+      "1": 1.84,
+      "0": 1.8,
+      "unknown": 1.8
+    },
+    "j445_7": {
+      "1": 2.95,
+      "0": 3.03,
+      "unknown": 3.05
+    },
+    "j445_8": {
+      "1": 2.38,
+      "0": 2.44,
+      "unknown": 2.46
+    },
+    "j445_9": {
+      "1": 2.37,
+      "0": 2.37,
+      "unknown": 2.37
+    },
+    "j445_10": {
+      "1": 2.58,
+      "0": 2.57,
+      "unknown": 2.58
+    },
+    "j445_11": {
+      "1": 1.84,
+      "0": 1.92,
+      "unknown": 1.86
+    },
+    "j445_12": {
+      "1": 2.56,
+      "0": 2.52,
+      "unknown": 2.53
+    },
+    "j445_13": {
+      "1": 2.86,
+      "0": 3.03,
+      "unknown": 3.03
+    },
+    "j445_14": {
+      "1": 1.69,
+      "0": 1.66,
+      "unknown": 1.65
+    },
+    "j445_15": {
+      "1": 2.01,
+      "0": 2.02,
+      "unknown": 2.0
+    },
+    "j445_16": {
+      "1": 1.81,
+      "0": 1.73,
+      "unknown": 1.74
+    },
+    "j445_17": {
+      "1": 1.87,
+      "0": 1.86,
+      "unknown": 1.86
+    },
+    "j445_18": {
+      "1": 2.63,
+      "0": 2.6,
+      "unknown": 2.63
+    },
+    "j445_19": {
+      "1": 2.61,
+      "0": 2.66,
+      "unknown": 2.68
+    },
+    "j445_20": {
+      "1": 2.31,
+      "0": 2.38,
+      "unknown": 2.36
+    },
+    "j445_21": {
+      "1": 1.95,
+      "0": 1.93,
+      "unknown": 1.96
+    },
+    "j445_22": {
+      "1": 3.35,
+      "0": 3.42,
+      "unknown": 3.41
+    },
+    "j445_23": {
+      "1": 2.18,
+      "0": 2.19,
+      "unknown": 2.14
+    },
+    "j445_24": {
+      "1": 2.09,
+      "0": 2.1,
+      "unknown": 2.11
+    }
+  }
+}

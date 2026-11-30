@@ -1,0 +1,3736 @@
+{
+  "source": "RLMS_IND_1994_2025_eng.dta",
+  "protocol": {
+    "baseline_year": 2016,
+    "baseline_age_inclusive": [
+      20,
+      60
+    ],
+    "main_years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021
+    ],
+    "diagnostic_years": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "weighted": false,
+    "questionnaire_register": "https://www.hse.ru/en/rlms/questionnaires/",
+    "positive": 1,
+    "negative": 0,
+    "nonbinary": [
+      "uncertain",
+      "censored",
+      "excluded"
+    ],
+    "suppression": "Counts of 1-4 and related partition cells are blank.",
+    "topcoded_counts": {
+      "attempt_reports": 3,
+      "reversal_reports": 3
+    }
+  },
+  "metadata": {
+    "idind": {
+      "label": "UNIQUE LONGITUDINAL PERSON ID",
+      "value_labels": {},
+      "stata_extended_missing": []
+    },
+    "year": {
+      "label": "YEAR",
+      "value_labels": {},
+      "stata_extended_missing": []
+    },
+    "id_w": {
+      "label": "WAVE OF SURVEY=YEAR",
+      "value_labels": {
+        "5": " 1994",
+        "6": " 1995",
+        "7": " 1996",
+        "8": " 1998",
+        "9": " 2000",
+        "10": " 2001",
+        "11": " 2002",
+        "12": " 2003",
+        "13": " 2004",
+        "14": " 2005",
+        "15": " 2006",
+        "16": " 2007",
+        "17": " 2008",
+        "18": " 2009",
+        "19": " 2010",
+        "20": " 2011",
+        "21": " 2012",
+        "22": " 2013",
+        "23": " 2014",
+        "24": " 2015",
+        "25": " 2016",
+        "26": " 2017",
+        "27": " 2018",
+        "28": " 2019",
+        "29": " 2020",
+        "30": " 2021",
+        "31": " 2022",
+        "32": " 2023",
+        "33": " 2024",
+        "34": " 2025"
+      },
+      "stata_extended_missing": []
+    },
+    "adult": {
+      "label": "RESPONDENT HAS ADULT FILE",
+      "value_labels": {
+        "0": "There is no adult questionnaire",
+        "1": "Yes, there is an adult quetionnaire"
+      },
+      "stata_extended_missing": []
+    },
+    "j60_1": {
+      "label": "EVER BEGAN OWN BUSINESS?",
+      "value_labels": {
+        "1": "Never tried",
+        "2": "Tried, but nothing came of it",
+        "3": "Tried and succeeded",
+        "99999997": "DOES NOT KNOW",
+        "99999998": "REFUSES TO ANSWER",
+        "99999999": "NO ANSWER"
+      },
+      "stata_extended_missing": []
+    }
+  },
+  "attrition_summary": {
+    "risk_set": {
+      "age_mean": 39.44,
+      "weight_median": 1.091,
+      "weight_iqr": 0.136,
+      "big_five_item_means": {
+        "j445_1": 2.15,
+        "j445_2": 1.75,
+        "j445_3": 2.74,
+        "j445_4": 2.39,
+        "j445_5": 2.5,
+        "j445_6": 1.82,
+        "j445_7": 3.02,
+        "j445_8": 2.44,
+        "j445_9": 2.37,
+        "j445_10": 2.57,
+        "j445_11": 1.89,
+        "j445_12": 2.53,
+        "j445_13": 3.0,
+        "j445_14": 1.67,
+        "j445_15": 2.01,
+        "j445_16": 1.75,
+        "j445_17": 1.86,
+        "j445_18": 2.62,
+        "j445_19": 2.65,
+        "j445_20": 2.35,
+        "j445_21": 1.95,
+        "j445_22": 3.4,
+        "j445_23": 2.17,
+        "j445_24": 2.1
+      }
+    },
+    "primary_binary": {
+      "age_mean": 40.43,
+      "weight_median": 1.07,
+      "weight_iqr": 0.136,
+      "big_five_item_means": {
+        "j445_1": 2.15,
+        "j445_2": 1.75,
+        "j445_3": 2.76,
+        "j445_4": 2.39,
+        "j445_5": 2.51,
+        "j445_6": 1.81,
+        "j445_7": 3.03,
+        "j445_8": 2.44,
+        "j445_9": 2.35,
+        "j445_10": 2.57,
+        "j445_11": 1.91,
+        "j445_12": 2.53,
+        "j445_13": 3.0,
+        "j445_14": 1.67,
+        "j445_15": 2.01,
+        "j445_16": 1.74,
+        "j445_17": 1.85,
+        "j445_18": 2.61,
+        "j445_19": 2.64,
+        "j445_20": 2.35,
+        "j445_21": 1.94,
+        "j445_22": 3.41,
+        "j445_23": 2.17,
+        "j445_24": 2.09
+      }
+    },
+    "censored": {
+      "age_mean": 37.49,
+      "weight_median": 1.091,
+      "weight_iqr": 0.088,
+      "big_five_item_means": {
+        "j445_1": 2.17,
+        "j445_2": 1.75,
+        "j445_3": 2.74,
+        "j445_4": 2.37,
+        "j445_5": 2.48,
+        "j445_6": 1.8,
+        "j445_7": 3.03,
+        "j445_8": 2.46,
+        "j445_9": 2.39,
+        "j445_10": 2.58,
+        "j445_11": 1.85,
+        "j445_12": 2.52,
+        "j445_13": 3.05,
+        "j445_14": 1.64,
+        "j445_15": 2.0,
+        "j445_16": 1.75,
+        "j445_17": 1.86,
+        "j445_18": 2.63,
+        "j445_19": 2.69,
+        "j445_20": 2.36,
+        "j445_21": 1.96,
+        "j445_22": 3.41,
+        "j445_23": 2.15,
+        "j445_24": 2.1
+      }
+    },
+    "uncertain": {
+      "age_mean": 38.53,
+      "weight_median": 1.094,
+      "weight_iqr": 0.142,
+      "big_five_item_means": {
+        "j445_1": 2.04,
+        "j445_2": 1.81,
+        "j445_3": 2.5,
+        "j445_4": 2.45,
+        "j445_5": 2.47,
+        "j445_6": 1.97,
+        "j445_7": 2.93,
+        "j445_8": 2.37,
+        "j445_9": 2.38,
+        "j445_10": 2.57,
+        "j445_11": 1.86,
+        "j445_12": 2.53,
+        "j445_13": 2.79,
+        "j445_14": 1.81,
+        "j445_15": 2.1,
+        "j445_16": 1.9,
+        "j445_17": 1.96,
+        "j445_18": 2.67,
+        "j445_19": 2.57,
+        "j445_20": 2.28,
+        "j445_21": 2.05,
+        "j445_22": 3.24,
+        "j445_23": 2.2,
+        "j445_24": 2.11
+      }
+    },
+    "no_adult_2021": {
+      "age_mean": 37.49,
+      "weight_median": 1.091,
+      "weight_iqr": 0.088,
+      "big_five_item_means": {
+        "j445_1": 2.16,
+        "j445_2": 1.75,
+        "j445_3": 2.73,
+        "j445_4": 2.38,
+        "j445_5": 2.47,
+        "j445_6": 1.8,
+        "j445_7": 3.03,
+        "j445_8": 2.45,
+        "j445_9": 2.39,
+        "j445_10": 2.58,
+        "j445_11": 1.84,
+        "j445_12": 2.52,
+        "j445_13": 3.05,
+        "j445_14": 1.64,
+        "j445_15": 2.0,
+        "j445_16": 1.75,
+        "j445_17": 1.87,
+        "j445_18": 2.63,
+        "j445_19": 2.68,
+        "j445_20": 2.36,
+        "j445_21": 1.96,
+        "j445_22": 3.41,
+        "j445_23": 2.16,
+        "j445_24": 2.1
+      }
+    }
+  },
+  "counts": [
+    {
+      "section": "integrity",
+      "group": "file",
+      "metric": "rows",
+      "n": 474600,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "integrity",
+      "group": "file",
+      "metric": "missing_idind",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "integrity",
+      "group": "file",
+      "metric": "missing_year",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "integrity",
+      "group": "file",
+      "metric": "missing_id_w",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "integrity",
+      "group": "file",
+      "metric": "missing_j60_1_system",
+      "n": 110965,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "file_response",
+      "group": "j60_1",
+      "metric": "never",
+      "n": 325156,
+      "denominator": 474600,
+      "pct": 68.51
+    },
+    {
+      "section": "file_response",
+      "group": "j60_1",
+      "metric": "tried_unsuccessful",
+      "n": 19214,
+      "denominator": 474600,
+      "pct": 4.05
+    },
+    {
+      "section": "file_response",
+      "group": "j60_1",
+      "metric": "tried_successful",
+      "n": 16031,
+      "denominator": 474600,
+      "pct": 3.38
+    },
+    {
+      "section": "file_response",
+      "group": "j60_1",
+      "metric": "dont_know",
+      "n": 1592,
+      "denominator": 474600,
+      "pct": 0.34
+    },
+    {
+      "section": "file_response",
+      "group": "j60_1",
+      "metric": "refusal",
+      "n": 262,
+      "denominator": 474600,
+      "pct": 0.06
+    },
+    {
+      "section": "file_response",
+      "group": "j60_1",
+      "metric": "no_answer",
+      "n": 1380,
+      "denominator": 474600,
+      "pct": 0.29
+    },
+    {
+      "section": "integrity",
+      "group": "2016-2025",
+      "metric": "missing_or_invalid_key",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "integrity",
+      "group": "2016-2025",
+      "metric": "duplicate_person_year",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "integrity",
+      "group": "2016-2025",
+      "metric": "year_wave_mismatch",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "integrity",
+      "group": "2016-2025",
+      "metric": "undocumented_target_codes",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "integrity",
+      "group": "2016-2025",
+      "metric": "valid_target_without_adult_questionnaire",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "never",
+      "n": 13569,
+      "denominator": 18756,
+      "pct": 72.34
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "tried_unsuccessful",
+      "n": 828,
+      "denominator": 18756,
+      "pct": 4.41
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "tried_successful",
+      "n": 740,
+      "denominator": 18756,
+      "pct": 3.95
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "dont_know",
+      "n": 143,
+      "denominator": 18756,
+      "pct": 0.76
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "refusal",
+      "n": 15,
+      "denominator": 18756,
+      "pct": 0.08
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "no_answer",
+      "n": 11,
+      "denominator": 18756,
+      "pct": 0.06
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "no_adult_questionnaire",
+      "n": 3450,
+      "denominator": 18756,
+      "pct": 18.39
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 18756,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 18756,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2016",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 18756,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2016",
+      "metric": "adult",
+      "n": 15306,
+      "denominator": 18756,
+      "pct": 81.61
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2016",
+      "metric": "valid_j60_1",
+      "n": 15137,
+      "denominator": 18756,
+      "pct": 80.7
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2016",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 18756,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2016",
+      "metric": "refusal",
+      "n": 15,
+      "denominator": 18756,
+      "pct": 0.08
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "never",
+      "n": 13885,
+      "denominator": 18953,
+      "pct": 73.26
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "tried_unsuccessful",
+      "n": 768,
+      "denominator": 18953,
+      "pct": 4.05
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "tried_successful",
+      "n": 736,
+      "denominator": 18953,
+      "pct": 3.88
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "dont_know",
+      "n": 73,
+      "denominator": 18953,
+      "pct": 0.39
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "refusal",
+      "n": 8,
+      "denominator": 18953,
+      "pct": 0.04
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "no_answer",
+      "n": 19,
+      "denominator": 18953,
+      "pct": 0.1
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "no_adult_questionnaire",
+      "n": 3464,
+      "denominator": 18953,
+      "pct": 18.28
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 18953,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 18953,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2017",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 18953,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2017",
+      "metric": "adult",
+      "n": 15489,
+      "denominator": 18953,
+      "pct": 81.72
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2017",
+      "metric": "valid_j60_1",
+      "n": 15389,
+      "denominator": 18953,
+      "pct": 81.2
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2017",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 18953,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2017",
+      "metric": "refusal",
+      "n": 8,
+      "denominator": 18953,
+      "pct": 0.04
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "never",
+      "n": 13405,
+      "denominator": 18234,
+      "pct": 73.52
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "tried_unsuccessful",
+      "n": 699,
+      "denominator": 18234,
+      "pct": 3.83
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "tried_successful",
+      "n": 710,
+      "denominator": 18234,
+      "pct": 3.89
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "dont_know",
+      "n": 107,
+      "denominator": 18234,
+      "pct": 0.59
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "refusal",
+      "n": 15,
+      "denominator": 18234,
+      "pct": 0.08
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "no_answer",
+      "n": 10,
+      "denominator": 18234,
+      "pct": 0.05
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "no_adult_questionnaire",
+      "n": 3288,
+      "denominator": 18234,
+      "pct": 18.03
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 18234,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 18234,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2018",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 18234,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2018",
+      "metric": "adult",
+      "n": 14946,
+      "denominator": 18234,
+      "pct": 81.97
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2018",
+      "metric": "valid_j60_1",
+      "n": 14814,
+      "denominator": 18234,
+      "pct": 81.24
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2018",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 18234,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2018",
+      "metric": "refusal",
+      "n": 15,
+      "denominator": 18234,
+      "pct": 0.08
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "never",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "tried_unsuccessful",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "tried_successful",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "dont_know",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "refusal",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "no_answer",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "no_adult_questionnaire",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "system_missing_adult",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_response",
+      "group": "2019",
+      "metric": "other_code",
+      "n": null,
+      "denominator": 18060,
+      "pct": null
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2019",
+      "metric": "adult",
+      "n": 14859,
+      "denominator": 18060,
+      "pct": 82.28
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2019",
+      "metric": "valid_j60_1",
+      "n": 14798,
+      "denominator": 18060,
+      "pct": 81.94
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2019",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 18060,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2019",
+      "metric": "refusal",
+      "n": 8,
+      "denominator": 18060,
+      "pct": 0.04
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "never",
+      "n": 13079,
+      "denominator": 17701,
+      "pct": 73.89
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "tried_unsuccessful",
+      "n": 762,
+      "denominator": 17701,
+      "pct": 4.3
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "tried_successful",
+      "n": 724,
+      "denominator": 17701,
+      "pct": 4.09
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "dont_know",
+      "n": 18,
+      "denominator": 17701,
+      "pct": 0.1
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "refusal",
+      "n": 8,
+      "denominator": 17701,
+      "pct": 0.05
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "no_answer",
+      "n": 8,
+      "denominator": 17701,
+      "pct": 0.05
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "no_adult_questionnaire",
+      "n": 3102,
+      "denominator": 17701,
+      "pct": 17.52
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 17701,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 17701,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2020",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 17701,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2020",
+      "metric": "adult",
+      "n": 14599,
+      "denominator": 17701,
+      "pct": 82.48
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2020",
+      "metric": "valid_j60_1",
+      "n": 14565,
+      "denominator": 17701,
+      "pct": 82.28
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2020",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 17701,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2020",
+      "metric": "refusal",
+      "n": 8,
+      "denominator": 17701,
+      "pct": 0.05
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "never",
+      "n": 12991,
+      "denominator": 17605,
+      "pct": 73.79
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "tried_unsuccessful",
+      "n": 781,
+      "denominator": 17605,
+      "pct": 4.44
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "tried_successful",
+      "n": 719,
+      "denominator": 17605,
+      "pct": 4.08
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "dont_know",
+      "n": 57,
+      "denominator": 17605,
+      "pct": 0.32
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "refusal",
+      "n": 16,
+      "denominator": 17605,
+      "pct": 0.09
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "no_answer",
+      "n": 17,
+      "denominator": 17605,
+      "pct": 0.1
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "no_adult_questionnaire",
+      "n": 3024,
+      "denominator": 17605,
+      "pct": 17.18
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 17605,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 17605,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2021",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 17605,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2021",
+      "metric": "adult",
+      "n": 14581,
+      "denominator": 17605,
+      "pct": 82.82
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2021",
+      "metric": "valid_j60_1",
+      "n": 14491,
+      "denominator": 17605,
+      "pct": 82.31
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2021",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 17605,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2021",
+      "metric": "refusal",
+      "n": 16,
+      "denominator": 17605,
+      "pct": 0.09
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "never",
+      "n": 12825,
+      "denominator": 17342,
+      "pct": 73.95
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "tried_unsuccessful",
+      "n": 660,
+      "denominator": 17342,
+      "pct": 3.81
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "tried_successful",
+      "n": 808,
+      "denominator": 17342,
+      "pct": 4.66
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "dont_know",
+      "n": 37,
+      "denominator": 17342,
+      "pct": 0.21
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "refusal",
+      "n": 10,
+      "denominator": 17342,
+      "pct": 0.06
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "no_answer",
+      "n": 34,
+      "denominator": 17342,
+      "pct": 0.2
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "no_adult_questionnaire",
+      "n": 2968,
+      "denominator": 17342,
+      "pct": 17.11
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 17342,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 17342,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2022",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 17342,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2022",
+      "metric": "adult",
+      "n": 14374,
+      "denominator": 17342,
+      "pct": 82.89
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2022",
+      "metric": "valid_j60_1",
+      "n": 14293,
+      "denominator": 17342,
+      "pct": 82.42
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2022",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 17342,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2022",
+      "metric": "refusal",
+      "n": 10,
+      "denominator": 17342,
+      "pct": 0.06
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "never",
+      "n": 12687,
+      "denominator": 17011,
+      "pct": 74.58
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "tried_unsuccessful",
+      "n": 649,
+      "denominator": 17011,
+      "pct": 3.82
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "tried_successful",
+      "n": 793,
+      "denominator": 17011,
+      "pct": 4.66
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "dont_know",
+      "n": 39,
+      "denominator": 17011,
+      "pct": 0.23
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "refusal",
+      "n": 18,
+      "denominator": 17011,
+      "pct": 0.11
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "no_answer",
+      "n": 35,
+      "denominator": 17011,
+      "pct": 0.21
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "no_adult_questionnaire",
+      "n": 2790,
+      "denominator": 17011,
+      "pct": 16.4
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 17011,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 17011,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2023",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 17011,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2023",
+      "metric": "adult",
+      "n": 14221,
+      "denominator": 17011,
+      "pct": 83.6
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2023",
+      "metric": "valid_j60_1",
+      "n": 14129,
+      "denominator": 17011,
+      "pct": 83.06
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2023",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 17011,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2023",
+      "metric": "refusal",
+      "n": 18,
+      "denominator": 17011,
+      "pct": 0.11
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "never",
+      "n": 12671,
+      "denominator": 16882,
+      "pct": 75.06
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "tried_unsuccessful",
+      "n": 652,
+      "denominator": 16882,
+      "pct": 3.86
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "tried_successful",
+      "n": 754,
+      "denominator": 16882,
+      "pct": 4.47
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "dont_know",
+      "n": 27,
+      "denominator": 16882,
+      "pct": 0.16
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "refusal",
+      "n": 17,
+      "denominator": 16882,
+      "pct": 0.1
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "no_answer",
+      "n": 51,
+      "denominator": 16882,
+      "pct": 0.3
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "no_adult_questionnaire",
+      "n": 2710,
+      "denominator": 16882,
+      "pct": 16.05
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 16882,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 16882,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2024",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 16882,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2024",
+      "metric": "adult",
+      "n": 14172,
+      "denominator": 16882,
+      "pct": 83.95
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2024",
+      "metric": "valid_j60_1",
+      "n": 14077,
+      "denominator": 16882,
+      "pct": 83.38
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2024",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 16882,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2024",
+      "metric": "refusal",
+      "n": 17,
+      "denominator": 16882,
+      "pct": 0.1
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "never",
+      "n": 12172,
+      "denominator": 16176,
+      "pct": 75.25
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "tried_unsuccessful",
+      "n": 619,
+      "denominator": 16176,
+      "pct": 3.83
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "tried_successful",
+      "n": 817,
+      "denominator": 16176,
+      "pct": 5.05
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "dont_know",
+      "n": 23,
+      "denominator": 16176,
+      "pct": 0.14
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "refusal",
+      "n": 7,
+      "denominator": 16176,
+      "pct": 0.04
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "no_answer",
+      "n": 39,
+      "denominator": 16176,
+      "pct": 0.24
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "no_adult_questionnaire",
+      "n": 2499,
+      "denominator": 16176,
+      "pct": 15.45
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 16176,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 16176,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_response",
+      "group": "2025",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 16176,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2025",
+      "metric": "adult",
+      "n": 13677,
+      "denominator": 16176,
+      "pct": 84.55
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2025",
+      "metric": "valid_j60_1",
+      "n": 13608,
+      "denominator": 16176,
+      "pct": 84.12
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2025",
+      "metric": "adult_and_j60_1_system_missing",
+      "n": 0,
+      "denominator": 16176,
+      "pct": 0.0
+    },
+    {
+      "section": "wave_coverage",
+      "group": "2025",
+      "metric": "refusal",
+      "n": 7,
+      "denominator": 16176,
+      "pct": 0.04
+    },
+    {
+      "section": "funnel",
+      "group": "baseline_2016",
+      "metric": "all",
+      "n": 18756,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "funnel",
+      "group": "baseline_2016",
+      "metric": "age_20_60",
+      "n": 10397,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "funnel",
+      "group": "baseline_2016",
+      "metric": "age_filter_loss",
+      "n": 8359,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "funnel",
+      "group": "baseline_2016",
+      "metric": "age_missing",
+      "n": 0,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "funnel",
+      "group": "baseline_2016",
+      "metric": "risk_set",
+      "n": 8919,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "funnel",
+      "group": "baseline_2016",
+      "metric": "excluded",
+      "n": 1478,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "baseline_response",
+      "group": "age_20_60",
+      "metric": "never",
+      "n": 8919,
+      "denominator": 10397,
+      "pct": 85.78
+    },
+    {
+      "section": "baseline_response",
+      "group": "age_20_60",
+      "metric": "prior_attempt",
+      "n": 1361,
+      "denominator": 10397,
+      "pct": 13.09
+    },
+    {
+      "section": "baseline_response",
+      "group": "age_20_60",
+      "metric": "unknown",
+      "n": 117,
+      "denominator": 10397,
+      "pct": 1.13
+    },
+    {
+      "section": "baseline_missing",
+      "group": "age_20_60",
+      "metric": "refusal",
+      "n": 9,
+      "denominator": 10397,
+      "pct": 0.09
+    },
+    {
+      "section": "baseline_missing",
+      "group": "age_20_60",
+      "metric": "explicit_no_answer",
+      "n": 6,
+      "denominator": 10397,
+      "pct": 0.06
+    },
+    {
+      "section": "baseline_missing",
+      "group": "age_20_60",
+      "metric": "dont_know",
+      "n": 102,
+      "denominator": 10397,
+      "pct": 0.98
+    },
+    {
+      "section": "baseline_missing",
+      "group": "age_20_60",
+      "metric": "no_adult_questionnaire",
+      "n": 0,
+      "denominator": 10397,
+      "pct": 0.0
+    },
+    {
+      "section": "primary",
+      "group": "risk_set",
+      "metric": "positive",
+      "n": 386,
+      "denominator": 8919,
+      "pct": 4.33
+    },
+    {
+      "section": "primary",
+      "group": "risk_set",
+      "metric": "negative",
+      "n": 5302,
+      "denominator": 8919,
+      "pct": 59.45
+    },
+    {
+      "section": "primary",
+      "group": "risk_set",
+      "metric": "uncertain",
+      "n": 594,
+      "denominator": 8919,
+      "pct": 6.66
+    },
+    {
+      "section": "primary",
+      "group": "risk_set",
+      "metric": "censored",
+      "n": 2637,
+      "denominator": 8919,
+      "pct": 29.57
+    },
+    {
+      "section": "funnel",
+      "group": "primary",
+      "metric": "binary",
+      "n": 5688,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "funnel",
+      "group": "primary",
+      "metric": "risk_set_loss",
+      "n": 3231,
+      "denominator": null,
+      "pct": null
+    },
+    {
+      "section": "primary",
+      "group": "binary",
+      "metric": "positive",
+      "n": 386,
+      "denominator": 5688,
+      "pct": 6.79
+    },
+    {
+      "section": "consistency",
+      "group": "loose_events",
+      "metric": "reversal",
+      "n": 594,
+      "denominator": 980,
+      "pct": 60.61
+    },
+    {
+      "section": "consistency",
+      "group": "risk_set",
+      "metric": "reversal",
+      "n": 594,
+      "denominator": 8919,
+      "pct": 6.66
+    },
+    {
+      "section": "evidence",
+      "group": "positive",
+      "metric": "repeated",
+      "n": 166,
+      "denominator": 386,
+      "pct": 43.01
+    },
+    {
+      "section": "evidence",
+      "group": "positive",
+      "metric": "single",
+      "n": 220,
+      "denominator": 386,
+      "pct": 56.99
+    },
+    {
+      "section": "first_attempt",
+      "group": "loose_events",
+      "metric": "2017",
+      "n": 293,
+      "denominator": 980,
+      "pct": 29.9
+    },
+    {
+      "section": "first_attempt",
+      "group": "loose_events",
+      "metric": "2018",
+      "n": 187,
+      "denominator": 980,
+      "pct": 19.08
+    },
+    {
+      "section": "first_attempt",
+      "group": "loose_events",
+      "metric": "2019",
+      "n": 166,
+      "denominator": 980,
+      "pct": 16.94
+    },
+    {
+      "section": "first_attempt",
+      "group": "loose_events",
+      "metric": "2020",
+      "n": 175,
+      "denominator": 980,
+      "pct": 17.86
+    },
+    {
+      "section": "first_attempt",
+      "group": "loose_events",
+      "metric": "2021",
+      "n": 159,
+      "denominator": 980,
+      "pct": 16.22
+    },
+    {
+      "section": "attempt_reports",
+      "group": "loose_events",
+      "metric": "1",
+      "n": 581,
+      "denominator": 980,
+      "pct": 59.29
+    },
+    {
+      "section": "attempt_reports",
+      "group": "loose_events",
+      "metric": "2",
+      "n": 225,
+      "denominator": 980,
+      "pct": 22.96
+    },
+    {
+      "section": "attempt_reports",
+      "group": "loose_events",
+      "metric": "3",
+      "n": 174,
+      "denominator": 980,
+      "pct": 17.76
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2017",
+      "metric": "adult",
+      "n": 8101,
+      "denominator": 8919,
+      "pct": 90.83
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2017",
+      "metric": "valid",
+      "n": 8057,
+      "denominator": 8919,
+      "pct": 90.34
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2017",
+      "metric": "never",
+      "n": 7764,
+      "denominator": 8919,
+      "pct": 87.05
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2017",
+      "metric": "attempt",
+      "n": 293,
+      "denominator": 8919,
+      "pct": 3.29
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2018",
+      "metric": "adult",
+      "n": 7360,
+      "denominator": 8919,
+      "pct": 82.52
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2018",
+      "metric": "valid",
+      "n": 7309,
+      "denominator": 8919,
+      "pct": 81.95
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2018",
+      "metric": "never",
+      "n": 7010,
+      "denominator": 8919,
+      "pct": 78.6
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2018",
+      "metric": "attempt",
+      "n": 299,
+      "denominator": 8919,
+      "pct": 3.35
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2019",
+      "metric": "adult",
+      "n": 6945,
+      "denominator": 8919,
+      "pct": 77.87
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2019",
+      "metric": "valid",
+      "n": 6923,
+      "denominator": 8919,
+      "pct": 77.62
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2019",
+      "metric": "never",
+      "n": 6621,
+      "denominator": 8919,
+      "pct": 74.23
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2019",
+      "metric": "attempt",
+      "n": 302,
+      "denominator": 8919,
+      "pct": 3.39
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2020",
+      "metric": "adult",
+      "n": 6428,
+      "denominator": 8919,
+      "pct": 72.07
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2020",
+      "metric": "valid",
+      "n": 6417,
+      "denominator": 8919,
+      "pct": 71.95
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2020",
+      "metric": "never",
+      "n": 6045,
+      "denominator": 8919,
+      "pct": 67.78
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2020",
+      "metric": "attempt",
+      "n": 372,
+      "denominator": 8919,
+      "pct": 4.17
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2021",
+      "metric": "adult",
+      "n": 6181,
+      "denominator": 8919,
+      "pct": 69.3
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2021",
+      "metric": "valid",
+      "n": 6150,
+      "denominator": 8919,
+      "pct": 68.95
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2021",
+      "metric": "never",
+      "n": 5758,
+      "denominator": 8919,
+      "pct": 64.56
+    },
+    {
+      "section": "risk_set_annual",
+      "group": "2021",
+      "metric": "attempt",
+      "n": 392,
+      "denominator": 8919,
+      "pct": 4.4
+    },
+    {
+      "section": "comparison",
+      "group": "loose_ever",
+      "metric": "positive",
+      "n": 980,
+      "denominator": 8919,
+      "pct": 10.99
+    },
+    {
+      "section": "comparison",
+      "group": "loose_ever",
+      "metric": "negative",
+      "n": 5302,
+      "denominator": 8919,
+      "pct": 59.45
+    },
+    {
+      "section": "comparison",
+      "group": "loose_ever",
+      "metric": "censored_no_attempt",
+      "n": 2637,
+      "denominator": 8919,
+      "pct": 29.57
+    },
+    {
+      "section": "comparison",
+      "group": "loose_ever",
+      "metric": "single_attempt_unresolved",
+      "n": 0,
+      "denominator": 8919,
+      "pct": 0.0
+    },
+    {
+      "section": "comparison",
+      "group": "loose_ever",
+      "metric": "binary",
+      "n": 6282,
+      "denominator": 8919,
+      "pct": 70.43
+    },
+    {
+      "section": "comparison",
+      "group": "repeated_ever",
+      "metric": "positive",
+      "n": 399,
+      "denominator": 8919,
+      "pct": 4.47
+    },
+    {
+      "section": "comparison",
+      "group": "repeated_ever",
+      "metric": "negative",
+      "n": 5302,
+      "denominator": 8919,
+      "pct": 59.45
+    },
+    {
+      "section": "comparison",
+      "group": "repeated_ever",
+      "metric": "censored_no_attempt",
+      "n": 2637,
+      "denominator": 8919,
+      "pct": 29.57
+    },
+    {
+      "section": "comparison",
+      "group": "repeated_ever",
+      "metric": "single_attempt_unresolved",
+      "n": 581,
+      "denominator": 8919,
+      "pct": 6.51
+    },
+    {
+      "section": "comparison",
+      "group": "repeated_ever",
+      "metric": "binary",
+      "n": 5701,
+      "denominator": 8919,
+      "pct": 63.92
+    },
+    {
+      "section": "comparison",
+      "group": "legacy_03b_ever",
+      "metric": "positive",
+      "n": 980,
+      "denominator": 8919,
+      "pct": 10.99
+    },
+    {
+      "section": "comparison",
+      "group": "legacy_03b_ever",
+      "metric": "negative",
+      "n": 5270,
+      "denominator": 8919,
+      "pct": 59.09
+    },
+    {
+      "section": "comparison",
+      "group": "legacy_03b_ever",
+      "metric": "censored_no_attempt",
+      "n": 2669,
+      "denominator": 8919,
+      "pct": 29.92
+    },
+    {
+      "section": "comparison",
+      "group": "legacy_03b_ever",
+      "metric": "single_attempt_unresolved",
+      "n": 0,
+      "denominator": 8919,
+      "pct": 0.0
+    },
+    {
+      "section": "comparison",
+      "group": "legacy_03b_ever",
+      "metric": "binary",
+      "n": 6250,
+      "denominator": 8919,
+      "pct": 70.08
+    },
+    {
+      "section": "comparison",
+      "group": "repeated_ever_positive",
+      "metric": "primary_uncertain",
+      "n": 233,
+      "denominator": 399,
+      "pct": 58.4
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "risk_set",
+      "metric": "0",
+      "n": 626,
+      "denominator": 8919,
+      "pct": 7.02
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "risk_set",
+      "metric": "1",
+      "n": 724,
+      "denominator": 8919,
+      "pct": 8.12
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "risk_set",
+      "metric": "2",
+      "n": 578,
+      "denominator": 8919,
+      "pct": 6.48
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "risk_set",
+      "metric": "3",
+      "n": 599,
+      "denominator": 8919,
+      "pct": 6.72
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "risk_set",
+      "metric": "4",
+      "n": 622,
+      "denominator": 8919,
+      "pct": 6.97
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "risk_set",
+      "metric": "5",
+      "n": 5770,
+      "denominator": 8919,
+      "pct": 64.69
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "never",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "tried_unsuccessful",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "tried_successful",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "dont_know",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "refusal",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "no_answer",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "no_adult_questionnaire",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "system_missing_adult",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "other_code",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "risk_set",
+      "metric": "no_person_year_record",
+      "n": null,
+      "denominator": 8919,
+      "pct": null
+    },
+    {
+      "section": "coverage_2021",
+      "group": "risk_set",
+      "metric": "valid",
+      "n": 6150,
+      "denominator": 8919,
+      "pct": 68.95
+    },
+    {
+      "section": "coverage_2021",
+      "group": "risk_set",
+      "metric": "no_adult_interview",
+      "n": 2738,
+      "denominator": 8919,
+      "pct": 30.7
+    },
+    {
+      "section": "coverage_2021",
+      "group": "risk_set",
+      "metric": "invalid_adult_response",
+      "n": 31,
+      "denominator": 8919,
+      "pct": 0.35
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "negative",
+      "metric": "0",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "negative",
+      "metric": "1",
+      "n": 11,
+      "denominator": 5302,
+      "pct": 0.21
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "negative",
+      "metric": "2",
+      "n": 21,
+      "denominator": 5302,
+      "pct": 0.4
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "negative",
+      "metric": "3",
+      "n": 63,
+      "denominator": 5302,
+      "pct": 1.19
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "negative",
+      "metric": "4",
+      "n": 254,
+      "denominator": 5302,
+      "pct": 4.79
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "negative",
+      "metric": "5",
+      "n": 4953,
+      "denominator": 5302,
+      "pct": 93.42
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "never",
+      "n": 5302,
+      "denominator": 5302,
+      "pct": 100.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "tried_unsuccessful",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "tried_successful",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "dont_know",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "refusal",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "no_answer",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "no_adult_questionnaire",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "system_missing_adult",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "other_code",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "response_2021",
+      "group": "negative",
+      "metric": "no_person_year_record",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "coverage_2021",
+      "group": "negative",
+      "metric": "valid",
+      "n": 5302,
+      "denominator": 5302,
+      "pct": 100.0
+    },
+    {
+      "section": "coverage_2021",
+      "group": "negative",
+      "metric": "no_adult_interview",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "coverage_2021",
+      "group": "negative",
+      "metric": "invalid_adult_response",
+      "n": 0,
+      "denominator": 5302,
+      "pct": 0.0
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "censored",
+      "metric": "0",
+      "n": 626,
+      "denominator": 2637,
+      "pct": 23.74
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "censored",
+      "metric": "1",
+      "n": 689,
+      "denominator": 2637,
+      "pct": 26.13
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "censored",
+      "metric": "2",
+      "n": 514,
+      "denominator": 2637,
+      "pct": 19.49
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "censored",
+      "metric": "3",
+      "n": 492,
+      "denominator": 2637,
+      "pct": 18.66
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "censored",
+      "metric": "4",
+      "n": 296,
+      "denominator": 2637,
+      "pct": 11.22
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "censored",
+      "metric": "5",
+      "n": 20,
+      "denominator": 2637,
+      "pct": 0.76
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "never",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "tried_unsuccessful",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "tried_successful",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "dont_know",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "refusal",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "no_answer",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "no_adult_questionnaire",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "system_missing_adult",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "other_code",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "censored",
+      "metric": "no_person_year_record",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "coverage_2021",
+      "group": "censored",
+      "metric": "valid",
+      "n": 0,
+      "denominator": 2637,
+      "pct": 0.0
+    },
+    {
+      "section": "coverage_2021",
+      "group": "censored",
+      "metric": "no_adult_interview",
+      "n": 2616,
+      "denominator": 2637,
+      "pct": 99.2
+    },
+    {
+      "section": "coverage_2021",
+      "group": "censored",
+      "metric": "invalid_adult_response",
+      "n": 21,
+      "denominator": 2637,
+      "pct": 0.8
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "positive",
+      "metric": "0",
+      "n": 0,
+      "denominator": 386,
+      "pct": 0.0
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "positive",
+      "metric": "1",
+      "n": 24,
+      "denominator": 386,
+      "pct": 6.22
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "positive",
+      "metric": "2",
+      "n": 32,
+      "denominator": 386,
+      "pct": 8.29
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "positive",
+      "metric": "3",
+      "n": 25,
+      "denominator": 386,
+      "pct": 6.48
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "positive",
+      "metric": "4",
+      "n": 34,
+      "denominator": 386,
+      "pct": 8.81
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "positive",
+      "metric": "5",
+      "n": 271,
+      "denominator": 386,
+      "pct": 70.21
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "never",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "tried_unsuccessful",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "tried_successful",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "dont_know",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "refusal",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "no_answer",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "no_adult_questionnaire",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "system_missing_adult",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "other_code",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "positive",
+      "metric": "no_person_year_record",
+      "n": null,
+      "denominator": 386,
+      "pct": null
+    },
+    {
+      "section": "coverage_2021",
+      "group": "positive",
+      "metric": "valid",
+      "n": 296,
+      "denominator": 386,
+      "pct": 76.68
+    },
+    {
+      "section": "coverage_2021",
+      "group": "positive",
+      "metric": "no_adult_interview",
+      "n": 85,
+      "denominator": 386,
+      "pct": 22.02
+    },
+    {
+      "section": "coverage_2021",
+      "group": "positive",
+      "metric": "invalid_adult_response",
+      "n": 5,
+      "denominator": 386,
+      "pct": 1.3
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "uncertain",
+      "metric": "0",
+      "n": 0,
+      "denominator": 594,
+      "pct": 0.0
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "uncertain",
+      "metric": "1",
+      "n": 0,
+      "denominator": 594,
+      "pct": 0.0
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "uncertain",
+      "metric": "2",
+      "n": 11,
+      "denominator": 594,
+      "pct": 1.85
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "uncertain",
+      "metric": "3",
+      "n": 19,
+      "denominator": 594,
+      "pct": 3.2
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "uncertain",
+      "metric": "4",
+      "n": 38,
+      "denominator": 594,
+      "pct": 6.4
+    },
+    {
+      "section": "interviews_2017_2021",
+      "group": "uncertain",
+      "metric": "5",
+      "n": 526,
+      "denominator": 594,
+      "pct": 88.55
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "never",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "tried_unsuccessful",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "tried_successful",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "dont_know",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "refusal",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "no_answer",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "no_adult_questionnaire",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "system_missing_adult",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "system_missing_adult_flag_unknown",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "other_code",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "response_2021",
+      "group": "uncertain",
+      "metric": "no_person_year_record",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "coverage_2021",
+      "group": "uncertain",
+      "metric": "valid",
+      "n": 552,
+      "denominator": 594,
+      "pct": 92.93
+    },
+    {
+      "section": "coverage_2021",
+      "group": "uncertain",
+      "metric": "no_adult_interview",
+      "n": 37,
+      "denominator": 594,
+      "pct": 6.23
+    },
+    {
+      "section": "coverage_2021",
+      "group": "uncertain",
+      "metric": "invalid_adult_response",
+      "n": 5,
+      "denominator": 594,
+      "pct": 0.84
+    },
+    {
+      "section": "negative_evidence",
+      "group": "negative",
+      "metric": "one_adult_interview",
+      "n": 11,
+      "denominator": 5302,
+      "pct": 0.21
+    },
+    {
+      "section": "negative_evidence",
+      "group": "negative",
+      "metric": "one_valid_answer",
+      "n": 11,
+      "denominator": 5302,
+      "pct": 0.21
+    },
+    {
+      "section": "negative_evidence",
+      "group": "negative",
+      "metric": "fewer_than_three_answers",
+      "n": 32,
+      "denominator": 5302,
+      "pct": 0.6
+    },
+    {
+      "section": "censoring",
+      "group": "censored",
+      "metric": "no_followup_adult",
+      "n": 626,
+      "denominator": 2637,
+      "pct": 23.74
+    },
+    {
+      "section": "censoring",
+      "group": "censored",
+      "metric": "no_adult_2021",
+      "n": 2616,
+      "denominator": 2637,
+      "pct": 99.2
+    },
+    {
+      "section": "censoring",
+      "group": "censored",
+      "metric": "adult_invalid_2021",
+      "n": 21,
+      "denominator": 2637,
+      "pct": 0.8
+    },
+    {
+      "section": "censoring",
+      "group": "censored",
+      "metric": "any_earlier_never",
+      "n": 2009,
+      "denominator": 2637,
+      "pct": 76.19
+    },
+    {
+      "section": "censoring",
+      "group": "censored",
+      "metric": "at_least_three_earlier_never",
+      "n": 804,
+      "denominator": 2637,
+      "pct": 30.49
+    },
+    {
+      "section": "censoring_2021_detail",
+      "group": "censored",
+      "metric": "no_person_year_record",
+      "n": 2616,
+      "denominator": 2637,
+      "pct": 99.2
+    },
+    {
+      "section": "censoring_2021_detail",
+      "group": "censored",
+      "metric": "only_non_adult_record",
+      "n": 0,
+      "denominator": 2637,
+      "pct": 0.0
+    },
+    {
+      "section": "censoring_2021_detail",
+      "group": "censored",
+      "metric": "refusal",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "censoring_2021_detail",
+      "group": "censored",
+      "metric": "dont_know",
+      "n": 14,
+      "denominator": 2637,
+      "pct": 0.53
+    },
+    {
+      "section": "censoring_2021_detail",
+      "group": "censored",
+      "metric": "explicit_no_answer",
+      "n": null,
+      "denominator": 2637,
+      "pct": null
+    },
+    {
+      "section": "horizon",
+      "group": "censored_2021",
+      "metric": "negative_at_2020",
+      "n": 370,
+      "denominator": 2637,
+      "pct": 14.03
+    },
+    {
+      "section": "horizon",
+      "group": "negative_2021",
+      "metric": "censored_at_2020",
+      "n": 118,
+      "denominator": 5302,
+      "pct": 2.23
+    },
+    {
+      "section": "first_reversal",
+      "group": "uncertain",
+      "metric": "2018",
+      "n": 140,
+      "denominator": 594,
+      "pct": 23.57
+    },
+    {
+      "section": "first_reversal",
+      "group": "uncertain",
+      "metric": "2019",
+      "n": 159,
+      "denominator": 594,
+      "pct": 26.77
+    },
+    {
+      "section": "first_reversal",
+      "group": "uncertain",
+      "metric": "2020",
+      "n": 130,
+      "denominator": 594,
+      "pct": 21.89
+    },
+    {
+      "section": "first_reversal",
+      "group": "uncertain",
+      "metric": "2021",
+      "n": 165,
+      "denominator": 594,
+      "pct": 27.78
+    },
+    {
+      "section": "reversal_reports",
+      "group": "uncertain",
+      "metric": "1",
+      "n": 245,
+      "denominator": 594,
+      "pct": 41.25
+    },
+    {
+      "section": "reversal_reports",
+      "group": "uncertain",
+      "metric": "2",
+      "n": 161,
+      "denominator": 594,
+      "pct": 27.1
+    },
+    {
+      "section": "reversal_reports",
+      "group": "uncertain",
+      "metric": "3",
+      "n": 188,
+      "denominator": 594,
+      "pct": 31.65
+    },
+    {
+      "section": "reversal_checks",
+      "group": "uncertain",
+      "metric": "adjacent_waves",
+      "n": 455,
+      "denominator": 594,
+      "pct": 76.6
+    },
+    {
+      "section": "reversal_checks",
+      "group": "uncertain",
+      "metric": "no_interview_between",
+      "n": 10,
+      "denominator": 594,
+      "pct": 1.68
+    },
+    {
+      "section": "reversal_checks",
+      "group": "uncertain",
+      "metric": "no_valid_answer_between",
+      "n": 24,
+      "denominator": 594,
+      "pct": 4.04
+    },
+    {
+      "section": "reversal_checks",
+      "group": "uncertain",
+      "metric": "complete_five_interviews",
+      "n": 526,
+      "denominator": 594,
+      "pct": 88.55
+    },
+    {
+      "section": "prior_history",
+      "group": "risk_set",
+      "metric": "reported_attempt_before_2016",
+      "n": 1520,
+      "denominator": 8919,
+      "pct": 17.04
+    },
+    {
+      "section": "prior_history",
+      "group": "uncertain",
+      "metric": "reported_attempt_before_2016",
+      "n": 288,
+      "denominator": 594,
+      "pct": 48.48
+    },
+    {
+      "section": "prior_history",
+      "group": "positive",
+      "metric": "reported_attempt_before_2016",
+      "n": 171,
+      "denominator": 386,
+      "pct": 44.3
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "positive",
+      "metric": "any_adult_interview",
+      "n": 259,
+      "denominator": 386,
+      "pct": 67.1
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "positive",
+      "metric": "any_valid_response",
+      "n": 259,
+      "denominator": 386,
+      "pct": 67.1
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "positive",
+      "metric": "any_attempt",
+      "n": 179,
+      "denominator": 386,
+      "pct": 46.37
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "positive",
+      "metric": "any_never",
+      "n": 178,
+      "denominator": 386,
+      "pct": 46.11
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "negative",
+      "metric": "any_adult_interview",
+      "n": 4887,
+      "denominator": 5302,
+      "pct": 92.17
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "negative",
+      "metric": "any_valid_response",
+      "n": 4884,
+      "denominator": 5302,
+      "pct": 92.12
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "negative",
+      "metric": "any_attempt",
+      "n": 314,
+      "denominator": 5302,
+      "pct": 5.92
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "negative",
+      "metric": "any_never",
+      "n": 4845,
+      "denominator": 5302,
+      "pct": 91.38
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "uncertain",
+      "metric": "any_adult_interview",
+      "n": 498,
+      "denominator": 594,
+      "pct": 83.84
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "uncertain",
+      "metric": "any_valid_response",
+      "n": 497,
+      "denominator": 594,
+      "pct": 83.67
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "uncertain",
+      "metric": "any_attempt",
+      "n": 200,
+      "denominator": 594,
+      "pct": 33.67
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "uncertain",
+      "metric": "any_never",
+      "n": 452,
+      "denominator": 594,
+      "pct": 76.09
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "censored",
+      "metric": "any_adult_interview",
+      "n": 214,
+      "denominator": 2637,
+      "pct": 8.12
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "censored",
+      "metric": "any_valid_response",
+      "n": 210,
+      "denominator": 2637,
+      "pct": 7.96
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "censored",
+      "metric": "any_attempt",
+      "n": 25,
+      "denominator": 2637,
+      "pct": 0.95
+    },
+    {
+      "section": "diagnostic_2022_2025",
+      "group": "censored",
+      "metric": "any_never",
+      "n": 201,
+      "denominator": 2637,
+      "pct": 7.62
+    },
+    {
+      "section": "attrition_age",
+      "group": "risk_set",
+      "metric": "20-29",
+      "n": 2028,
+      "denominator": 8919,
+      "pct": 22.74
+    },
+    {
+      "section": "attrition_age",
+      "group": "risk_set",
+      "metric": "30-39",
+      "n": 2631,
+      "denominator": 8919,
+      "pct": 29.5
+    },
+    {
+      "section": "attrition_age",
+      "group": "risk_set",
+      "metric": "40-49",
+      "n": 2062,
+      "denominator": 8919,
+      "pct": 23.12
+    },
+    {
+      "section": "attrition_age",
+      "group": "risk_set",
+      "metric": "50-60",
+      "n": 2198,
+      "denominator": 8919,
+      "pct": 24.64
+    },
+    {
+      "section": "attrition_sex",
+      "group": "risk_set",
+      "metric": "men",
+      "n": 3871,
+      "denominator": 8919,
+      "pct": 43.4
+    },
+    {
+      "section": "attrition_sex",
+      "group": "risk_set",
+      "metric": "women",
+      "n": 5048,
+      "denominator": 8919,
+      "pct": 56.6
+    },
+    {
+      "section": "attrition_sex",
+      "group": "risk_set",
+      "metric": "unknown",
+      "n": 0,
+      "denominator": 8919,
+      "pct": 0.0
+    },
+    {
+      "section": "attrition_education",
+      "group": "risk_set",
+      "metric": "secondary_school_or_below",
+      "n": 3860,
+      "denominator": 8919,
+      "pct": 43.28
+    },
+    {
+      "section": "attrition_education",
+      "group": "risk_set",
+      "metric": "vocational",
+      "n": 2360,
+      "denominator": 8919,
+      "pct": 26.46
+    },
+    {
+      "section": "attrition_education",
+      "group": "risk_set",
+      "metric": "higher",
+      "n": 2686,
+      "denominator": 8919,
+      "pct": 30.12
+    },
+    {
+      "section": "attrition_education",
+      "group": "risk_set",
+      "metric": "unknown",
+      "n": 13,
+      "denominator": 8919,
+      "pct": 0.15
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "risk_set",
+      "metric": "big_five_all_24_valid",
+      "n": 8340,
+      "denominator": 8919,
+      "pct": 93.51
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "risk_set",
+      "metric": "valid_baseline_weight",
+      "n": 5819,
+      "denominator": 8919,
+      "pct": 65.24
+    },
+    {
+      "section": "attrition_age",
+      "group": "primary_binary",
+      "metric": "20-29",
+      "n": 1114,
+      "denominator": 5688,
+      "pct": 19.59
+    },
+    {
+      "section": "attrition_age",
+      "group": "primary_binary",
+      "metric": "30-39",
+      "n": 1650,
+      "denominator": 5688,
+      "pct": 29.01
+    },
+    {
+      "section": "attrition_age",
+      "group": "primary_binary",
+      "metric": "40-49",
+      "n": 1379,
+      "denominator": 5688,
+      "pct": 24.24
+    },
+    {
+      "section": "attrition_age",
+      "group": "primary_binary",
+      "metric": "50-60",
+      "n": 1545,
+      "denominator": 5688,
+      "pct": 27.16
+    },
+    {
+      "section": "attrition_sex",
+      "group": "primary_binary",
+      "metric": "men",
+      "n": 2322,
+      "denominator": 5688,
+      "pct": 40.82
+    },
+    {
+      "section": "attrition_sex",
+      "group": "primary_binary",
+      "metric": "women",
+      "n": 3366,
+      "denominator": 5688,
+      "pct": 59.18
+    },
+    {
+      "section": "attrition_sex",
+      "group": "primary_binary",
+      "metric": "unknown",
+      "n": 0,
+      "denominator": 5688,
+      "pct": 0.0
+    },
+    {
+      "section": "attrition_education",
+      "group": "primary_binary",
+      "metric": "secondary_school_or_below",
+      "n": null,
+      "denominator": 5688,
+      "pct": null
+    },
+    {
+      "section": "attrition_education",
+      "group": "primary_binary",
+      "metric": "vocational",
+      "n": null,
+      "denominator": 5688,
+      "pct": null
+    },
+    {
+      "section": "attrition_education",
+      "group": "primary_binary",
+      "metric": "higher",
+      "n": null,
+      "denominator": 5688,
+      "pct": null
+    },
+    {
+      "section": "attrition_education",
+      "group": "primary_binary",
+      "metric": "unknown",
+      "n": null,
+      "denominator": 5688,
+      "pct": null
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "primary_binary",
+      "metric": "big_five_all_24_valid",
+      "n": 5352,
+      "denominator": 5688,
+      "pct": 94.09
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "primary_binary",
+      "metric": "valid_baseline_weight",
+      "n": 3791,
+      "denominator": 5688,
+      "pct": 66.65
+    },
+    {
+      "section": "attrition_age",
+      "group": "censored",
+      "metric": "20-29",
+      "n": 774,
+      "denominator": 2637,
+      "pct": 29.35
+    },
+    {
+      "section": "attrition_age",
+      "group": "censored",
+      "metric": "30-39",
+      "n": 791,
+      "denominator": 2637,
+      "pct": 30.0
+    },
+    {
+      "section": "attrition_age",
+      "group": "censored",
+      "metric": "40-49",
+      "n": 544,
+      "denominator": 2637,
+      "pct": 20.63
+    },
+    {
+      "section": "attrition_age",
+      "group": "censored",
+      "metric": "50-60",
+      "n": 528,
+      "denominator": 2637,
+      "pct": 20.02
+    },
+    {
+      "section": "attrition_sex",
+      "group": "censored",
+      "metric": "men",
+      "n": 1225,
+      "denominator": 2637,
+      "pct": 46.45
+    },
+    {
+      "section": "attrition_sex",
+      "group": "censored",
+      "metric": "women",
+      "n": 1412,
+      "denominator": 2637,
+      "pct": 53.55
+    },
+    {
+      "section": "attrition_sex",
+      "group": "censored",
+      "metric": "unknown",
+      "n": 0,
+      "denominator": 2637,
+      "pct": 0.0
+    },
+    {
+      "section": "attrition_education",
+      "group": "censored",
+      "metric": "secondary_school_or_below",
+      "n": 1173,
+      "denominator": 2637,
+      "pct": 44.48
+    },
+    {
+      "section": "attrition_education",
+      "group": "censored",
+      "metric": "vocational",
+      "n": 685,
+      "denominator": 2637,
+      "pct": 25.98
+    },
+    {
+      "section": "attrition_education",
+      "group": "censored",
+      "metric": "higher",
+      "n": 771,
+      "denominator": 2637,
+      "pct": 29.24
+    },
+    {
+      "section": "attrition_education",
+      "group": "censored",
+      "metric": "unknown",
+      "n": 8,
+      "denominator": 2637,
+      "pct": 0.3
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "censored",
+      "metric": "big_five_all_24_valid",
+      "n": 2444,
+      "denominator": 2637,
+      "pct": 92.68
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "censored",
+      "metric": "valid_baseline_weight",
+      "n": 1628,
+      "denominator": 2637,
+      "pct": 61.74
+    },
+    {
+      "section": "attrition_age",
+      "group": "uncertain",
+      "metric": "20-29",
+      "n": 140,
+      "denominator": 594,
+      "pct": 23.57
+    },
+    {
+      "section": "attrition_age",
+      "group": "uncertain",
+      "metric": "30-39",
+      "n": 190,
+      "denominator": 594,
+      "pct": 31.99
+    },
+    {
+      "section": "attrition_age",
+      "group": "uncertain",
+      "metric": "40-49",
+      "n": 139,
+      "denominator": 594,
+      "pct": 23.4
+    },
+    {
+      "section": "attrition_age",
+      "group": "uncertain",
+      "metric": "50-60",
+      "n": 125,
+      "denominator": 594,
+      "pct": 21.04
+    },
+    {
+      "section": "attrition_sex",
+      "group": "uncertain",
+      "metric": "men",
+      "n": 324,
+      "denominator": 594,
+      "pct": 54.55
+    },
+    {
+      "section": "attrition_sex",
+      "group": "uncertain",
+      "metric": "women",
+      "n": 270,
+      "denominator": 594,
+      "pct": 45.45
+    },
+    {
+      "section": "attrition_sex",
+      "group": "uncertain",
+      "metric": "unknown",
+      "n": 0,
+      "denominator": 594,
+      "pct": 0.0
+    },
+    {
+      "section": "attrition_education",
+      "group": "uncertain",
+      "metric": "secondary_school_or_below",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "attrition_education",
+      "group": "uncertain",
+      "metric": "vocational",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "attrition_education",
+      "group": "uncertain",
+      "metric": "higher",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "attrition_education",
+      "group": "uncertain",
+      "metric": "unknown",
+      "n": null,
+      "denominator": 594,
+      "pct": null
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "uncertain",
+      "metric": "big_five_all_24_valid",
+      "n": 544,
+      "denominator": 594,
+      "pct": 91.58
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "uncertain",
+      "metric": "valid_baseline_weight",
+      "n": 400,
+      "denominator": 594,
+      "pct": 67.34
+    },
+    {
+      "section": "attrition_age",
+      "group": "no_adult_2021",
+      "metric": "20-29",
+      "n": 799,
+      "denominator": 2738,
+      "pct": 29.18
+    },
+    {
+      "section": "attrition_age",
+      "group": "no_adult_2021",
+      "metric": "30-39",
+      "n": 825,
+      "denominator": 2738,
+      "pct": 30.13
+    },
+    {
+      "section": "attrition_age",
+      "group": "no_adult_2021",
+      "metric": "40-49",
+      "n": 567,
+      "denominator": 2738,
+      "pct": 20.71
+    },
+    {
+      "section": "attrition_age",
+      "group": "no_adult_2021",
+      "metric": "50-60",
+      "n": 547,
+      "denominator": 2738,
+      "pct": 19.98
+    },
+    {
+      "section": "attrition_sex",
+      "group": "no_adult_2021",
+      "metric": "men",
+      "n": 1276,
+      "denominator": 2738,
+      "pct": 46.6
+    },
+    {
+      "section": "attrition_sex",
+      "group": "no_adult_2021",
+      "metric": "women",
+      "n": 1462,
+      "denominator": 2738,
+      "pct": 53.4
+    },
+    {
+      "section": "attrition_sex",
+      "group": "no_adult_2021",
+      "metric": "unknown",
+      "n": 0,
+      "denominator": 2738,
+      "pct": 0.0
+    },
+    {
+      "section": "attrition_education",
+      "group": "no_adult_2021",
+      "metric": "secondary_school_or_below",
+      "n": 1211,
+      "denominator": 2738,
+      "pct": 44.23
+    },
+    {
+      "section": "attrition_education",
+      "group": "no_adult_2021",
+      "metric": "vocational",
+      "n": 716,
+      "denominator": 2738,
+      "pct": 26.15
+    },
+    {
+      "section": "attrition_education",
+      "group": "no_adult_2021",
+      "metric": "higher",
+      "n": 802,
+      "denominator": 2738,
+      "pct": 29.29
+    },
+    {
+      "section": "attrition_education",
+      "group": "no_adult_2021",
+      "metric": "unknown",
+      "n": 9,
+      "denominator": 2738,
+      "pct": 0.33
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "no_adult_2021",
+      "metric": "big_five_all_24_valid",
+      "n": 2532,
+      "denominator": 2738,
+      "pct": 92.48
+    },
+    {
+      "section": "attrition_coverage",
+      "group": "no_adult_2021",
+      "metric": "valid_baseline_weight",
+      "n": 1682,
+      "denominator": 2738,
+      "pct": 61.43
+    }
+  ]
+}

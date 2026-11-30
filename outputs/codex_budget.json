@@ -1,0 +1,65 @@
+{
+  "total_observed_tokens": 11386184,
+  "runs": [
+    {
+      "stage": "01",
+      "outcome": "error",
+      "utc": "2026-11-23T10:34:36.204871+00:00",
+      "input": 0,
+      "output": 0,
+      "cached_input": 0,
+      "observed": 0,
+      "turns": 0
+    },
+    {
+      "stage": "01",
+      "outcome": "error",
+      "utc": "2026-11-23T10:37:53.018944+00:00",
+      "input": 0,
+      "output": 0,
+      "cached_input": 0,
+      "observed": 0,
+      "turns": 0
+    },
+    {
+      "stage": "01",
+      "outcome": "ok",
+      "utc": "2026-11-23T10:51:39.717999+00:00",
+      "input": 2206121,
+      "output": 20628,
+      "cached_input": 2101504,
+      "observed": 2226749,
+      "turns": 1
+    },
+    {
+      "stage": "02",
+      "outcome": "ok",
+      "utc": "2026-11-23T11:15:05.682403+00:00",
+      "input": 5395080,
+      "output": 32748,
+      "cached_input": 5175168,
+      "observed": 5427828,
+      "turns": 1
+    },
+    {
+      "stage": "03",
+      "outcome": "ok",
+      "utc": "2026-11-23T11:27:23.816435+00:00",
+      "input": 868737,
+      "output": 16323,
+      "cached_input": 799872,
+      "observed": 885060,
+      "turns": 1
+    },
+    {
+      "stage": "04",
+      "outcome": "ok",
+      "utc": "2026-11-23T11:49:04.451684+00:00",
+      "input": 2821964,
+      "output": 24583,
+      "cached_input": 2732544,
+      "observed": 2846547,
+      "turns": 1
+    }
+  ]
+}

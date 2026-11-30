@@ -1,0 +1,14 @@
+[
+  {
+    "file": "RLMS_IND_1994_2025_eng.dta",
+    "metadata_number_rows": 474600,
+    "variables": 4283,
+    "idind": true,
+    "year": true,
+    "wave_field_id_w": true,
+    "ever_attempt_candidates": [
+      "j60_1"
+    ],
+    "personality_item_candidates_count": 24
+  }
+]
