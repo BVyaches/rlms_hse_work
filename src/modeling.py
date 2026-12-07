@@ -61,7 +61,6 @@ def make_classifier(name):
 
 
 def validation_threshold(y, probability):
-    """Maximize balanced accuracy, resolving ties by proximity to 0.5."""
     fpr, tpr, thresholds = roc_curve(y, probability, drop_intermediate=False)
     thresholds[0] = np.nextafter(probability.max(), np.inf)
     balanced = (1 + tpr - fpr) / 2
@@ -74,7 +73,6 @@ def validation_threshold(y, probability):
 def evaluate(y, probability, threshold):
     prediction = probability >= threshold
     cells = confusion_matrix(y, prediction, labels=[0, 1]).ravel()
-    # Suppress the full matrix if the margins could reveal a small nonempty cell.
     visible = [None] * 4 if ((cells > 0) & (cells < 5)).any() else cells.tolist()
     return {
         "n": len(y), "prevalence": float(y.mean()), "threshold": threshold,
@@ -90,7 +88,6 @@ def evaluate(y, probability, threshold):
 
 
 def calibration_points(y, probability):
-    """Ten fixed probability bins, with small nonempty cells suppressed."""
     groups = np.searchsorted(np.linspace(0, 1, 11)[1:-1], probability, side="right")
     points = []
     for group in range(10):

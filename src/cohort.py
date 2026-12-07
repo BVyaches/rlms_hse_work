@@ -5,6 +5,7 @@ import pyreadstat
 
 from src.labeling import EXPERIENCE_END, EXPERIENCE_START, classify_experience, employment_evidence
 
+
 BASELINE = 2016
 ITEMS = [f"j445_{number}" for number in range(1, 25)]
 FEATURES = ["age", "h5", "diplom", "j446", *ITEMS]
